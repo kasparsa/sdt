@@ -69,10 +69,4 @@ This project serves as a practical demonstration that complex analog signal gene
 
 Any feedback, suggestions, or improvements are highly welcome.
 
-<video src="https://github.com/kasparsa/sdt/tree/main/doc/20260427_224420.mp4"
-       controls
-       width="100%"
-       autoplay
-       loop
-       muted>
-</video>
+[Watch the demonstration](https://github.com/kasparsa/sdt/tree/main/doc/20260427_224420.mp4)
